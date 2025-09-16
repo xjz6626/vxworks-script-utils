@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Binary and build artifacts from your project
+# 根据您的文件，bin 目录似乎是编译输出，通常不建议上传
+/bin/
+*.dll
+*.ilk
+*.pdb
+
+# Virtual environment
+venv/
+*.venv/
+env/
